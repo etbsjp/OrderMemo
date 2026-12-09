@@ -3,7 +3,7 @@ Contributors:      etbsjp
 Donate link:       https://etbs.jp/product/donate/
 Tags:              woocommerce, order notes, templates, canned responses, shop manager
 Requires PHP:      7.4
-Tested up to:      7.1
+Tested up to:      7.2
 Stable tag:        1.1.0
 Requires Plugins:  woocommerce
 License:           GPLv2 or later
